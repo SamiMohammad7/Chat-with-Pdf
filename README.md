@@ -8,8 +8,8 @@ This project highlights how to leverage a ChromaDB vector store in a Langchain p
 2. Activate it: 
    - Windows:`.\langchainenv\Scripts\activate`
    - Mac: `source langchain/bin/activate'
-3. Clone this repo `git clone https://github.com/nicknochnack/LangchainDocuments`
-4. Go into the directory `cd LangchainDocuments`
+3. Clone this repo `git clone https://github.com/SamiMohammad7/Chat-with-Pdf`
+4. Go into the directory `cd Chat-with-Pdf`
 5. Install the required dependencies `pip install -r requirements.txt`
 6. Add your OpenAI APIKey to line 52 of `app.py`
 7. Start the app `streamlit run app.py`
